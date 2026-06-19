@@ -1,0 +1,80 @@
+
+*{
+    margin: 1vw;
+
+    box-sizing: border-box;
+}
+
+#logo{
+    color: rgb(54,54,54);
+    font-family: Arial, Helvetica, sans-serif;
+    display:inline-block;
+    width:15vw;
+}
+
+nav{
+    display:inline-block;
+    width:60vw;
+    text-align:center;
+    padding-top:2vh;
+}
+
+a{
+    display:inline-block;
+    text-decoration:none;
+    letter-spacing:0.2vw;
+    margin:0 1vw;
+}
+
+strong{
+    display:inline-block;
+    width:12vw;
+    background-color:rgb(175,208,222);
+    color:darkblue;
+    padding:1vh 1vw;
+    border-radius:0.5vw;
+    text-align:center;
+    float: right;
+}
+
+div
+{
+margin: 20vh;
+}
+p{
+    font-weight:500;
+    font-size:3vw;
+    width:25vw;
+}
+
+#para{
+    font-size:1vw;
+}
+
+button{
+    background-color:rgb(152,201,220);
+    color:blue;
+    font-weight:bold;
+    width:20vw;
+    height:6vh;
+    border-radius:2vw;
+    border:none;
+    transform: rotate(360deg);
+    
+}
+button:hover{
+    transition: 3s ease;
+    transform: scale(1.5) rotate(345deg) ;  
+}
+
+.content{
+    display: inline-block;
+    width: 35vw;
+    vertical-align: middle;
+}
+
+img{
+    display: inline-block;
+    width: 35vw;
+    vertical-align: middle;
+}
